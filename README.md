@@ -2,7 +2,12 @@
 
 LightV is a browser-first computer-use SDK for agents that prefer structural interaction paths such as DOM snapshots, browser automation, and CLI tools, while escalating to visual inspection only when the task context suggests that screenshots or other visual feedback will improve task quality.
 
-The SDK is designed to plug into existing agent runtimes. It does not force a fixed plan. Instead, it provides:
+The repository now has two layers:
+
+- a browser-first SDK and demo layer in `src/`
+- an Anthropic/Codex-style local skill in `codex-skill/do-with-code-check-by-image/`
+
+The SDK is still useful as a reference implementation and helper layer. The skill is the preferred top-level packaging when you want a long-term-memory style agent behavior. The project provides:
 
 - code-first interaction skills
 - vision capture and inspection skills
@@ -51,6 +56,7 @@ npm install
 npm run build
 npm run demo:homepage
 npm run demo:rules
+npm run install:codex-skill
 ```
 
 To run the Xiaohongshu draft/publish demo safely in dry-run mode:
@@ -65,6 +71,16 @@ To run the browser rule suite against local fixture pages:
 npm run demo:rules
 ```
 
+To install the local Codex skill as a symlink into `~/.codex/skills`:
+
+```bash
+npm run install:codex-skill
+```
+
+The installed skill directory will point to:
+
+- [do-with-code-check-by-image](/Users/ursula/Documents/Playground/LightV/codex-skill/do-with-code-check-by-image)
+
 ## Current Scope
 
 Version 1 is browser-first and optimized for macOS local testing:
@@ -76,6 +92,18 @@ Version 1 is browser-first and optimized for macOS local testing:
 - local fixture pages that intentionally trigger visual-check rules
 
 Desktop automation interfaces for Linux and Windows are defined but intentionally lightweight in this first version.
+
+## Skill Packaging
+
+The local skill lives here:
+
+- [SKILL.md](/Users/ursula/Documents/Playground/LightV/codex-skill/do-with-code-check-by-image/SKILL.md)
+- [openai.yaml](/Users/ursula/Documents/Playground/LightV/codex-skill/do-with-code-check-by-image/agents/openai.yaml)
+- [script catalog](/Users/ursula/Documents/Playground/LightV/codex-skill/do-with-code-check-by-image/references/script-catalog.md)
+
+The top-level strategy phrase is:
+
+- `Do with code, check by Image`
 
 ## Integration Model
 

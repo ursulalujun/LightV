@@ -1,0 +1,4 @@
+interface:
+  display_name: "Do with code, check by Image"
+  short_description: "Prefer code-first browser work and use screenshots only when they help"
+  default_prompt: "Use $do-with-code-check-by-image for browser or desktop tasks where DOM, snapshot, CLI, or other structural signals should be the default interaction path, and screenshots should be captured only when they are justified by failure recovery, publish/preview verification, suspicious navigation, non-structural content, spatial disambiguation, or DOM-visible consistency risks."

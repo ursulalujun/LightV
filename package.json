@@ -13,7 +13,8 @@
     "demo:homepage": "tsx src/demos/homepage-demo.ts",
     "demo:xhs": "tsx src/demos/xiaohongshu-demo.ts",
     "demo:policy": "tsx src/demos/policy-walkthrough.ts",
-    "demo:rules": "tsx src/demos/browser-rule-demo.ts"
+    "demo:rules": "tsx src/demos/browser-rule-demo.ts",
+    "install:codex-skill": "bash scripts/install_codex_skill.sh"
   },
   "keywords": [
     "agent",
