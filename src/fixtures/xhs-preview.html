@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>发布预览</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+        background: #f6f6f6;
+      }
+      .shell {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 24px;
+        display: grid;
+        grid-template-columns: 1.4fr 360px;
+        gap: 20px;
+      }
+      .editor,
+      .preview {
+        background: white;
+        border-radius: 24px;
+        padding: 24px;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+      }
+      .preview-phone {
+        width: 320px;
+        margin: 0 auto;
+        border: 12px solid #111;
+        border-radius: 36px;
+        overflow: hidden;
+      }
+      .preview-body {
+        padding: 16px;
+        font-size: 14px;
+        line-height: 1.7;
+      }
+      .tag {
+        display: inline-block;
+        padding: 4px 8px;
+        border-radius: 999px;
+        background: #ffe9e6;
+        color: #e63f28;
+      }
+      textarea,
+      input {
+        width: 100%;
+        box-sizing: border-box;
+        margin-top: 12px;
+        padding: 12px;
+        border-radius: 14px;
+        border: 1px solid #ddd;
+      }
+      .actions {
+        display: flex;
+        gap: 12px;
+        margin-top: 18px;
+      }
+      button {
+        padding: 12px 16px;
+        border-radius: 999px;
+        border: none;
+      }
+      .publish {
+        background: #ff4d4f;
+        color: white;
+      }
+      .warning {
+        display: none;
+        margin-top: 12px;
+        color: #c2410c;
+      }
+      body.preview-mismatch .warning {
+        display: block;
+      }
+    </style>
+    <script>
+      function syncPreview() {
+        const title = document.getElementById("title").value;
+        const body = document.getElementById("body").value;
+        document.getElementById("preview-title").textContent = title || "未填写标题";
+        document.getElementById("preview-body").textContent = body;
+      }
+      function toggleMismatch() {
+        document.body.classList.toggle("preview-mismatch");
+      }
+    </script>
+  </head>
+  <body>
+    <div class="shell">
+      <section class="editor">
+        <span class="tag">发布预览</span>
+        <h1>图文编辑</h1>
+        <input id="title" placeholder="填写标题" oninput="syncPreview()" />
+        <textarea id="body" rows="16" placeholder="填写正文" oninput="syncPreview()"></textarea>
+        <div class="actions">
+          <button onclick="toggleMismatch()">制造预览不一致</button>
+          <button class="publish">发布</button>
+        </div>
+        <p class="warning">当前页面故意制造了编辑态与预览态不一致，方便测试 cross-modal 检查。</p>
+      </section>
+      <aside class="preview">
+        <h2>笔记预览</h2>
+        <div class="preview-phone">
+          <div class="preview-body">
+            <strong id="preview-title">未填写标题</strong>
+            <p id="preview-body"></p>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </body>
+  </html>

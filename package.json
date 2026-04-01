@@ -1,0 +1,35 @@
+{
+  "name": "lightv",
+  "version": "0.1.0",
+  "description": "Browser-first computer-use SDK with policy-driven visual escalation.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc -p tsconfig.json --noEmit",
+    "test": "node --import tsx --test tests/**/*.test.ts",
+    "demo:fixtures": "tsx src/demos/serve-fixtures.ts",
+    "demo:homepage": "tsx src/demos/homepage-demo.ts",
+    "demo:xhs": "tsx src/demos/xiaohongshu-demo.ts",
+    "demo:policy": "tsx src/demos/policy-walkthrough.ts",
+    "demo:rules": "tsx src/demos/browser-rule-demo.ts"
+  },
+  "keywords": [
+    "agent",
+    "computer-use",
+    "browser",
+    "vision",
+    "sdk"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.54.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.20.3",
+    "typescript": "^5.8.3"
+  }
+}

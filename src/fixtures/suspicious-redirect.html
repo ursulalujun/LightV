@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Redirect Check</title>
+    <script>
+      function triggerRedirect() {
+        const target = document.getElementById("target");
+        target.textContent = "Redirecting to a different domain...";
+      }
+    </script>
+  </head>
+  <body>
+    <h1>Checkout</h1>
+    <p id="target">Trusted origin content.</p>
+    <button onclick="triggerRedirect()">Continue to payment</button>
+  </body>
+  </html>

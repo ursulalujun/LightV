@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Project Homepage Preview</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f8f3eb;
+        --fg: #1e2228;
+        --accent: #e85d3f;
+      }
+      body {
+        margin: 0;
+        font-family: ui-serif, Georgia, serif;
+        background: radial-gradient(circle at top, #fff8ef, var(--bg));
+        color: var(--fg);
+      }
+      .hero {
+        max-width: 1080px;
+        margin: 0 auto;
+        padding: 96px 24px 72px;
+        display: grid;
+        grid-template-columns: 1.3fr 1fr;
+        gap: 32px;
+        align-items: center;
+      }
+      .card {
+        padding: 24px;
+        border-radius: 24px;
+        background: rgba(255, 255, 255, 0.78);
+        box-shadow: 0 24px 60px rgba(39, 24, 11, 0.12);
+      }
+      .eyebrow {
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--accent);
+      }
+      .actions {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      button {
+        padding: 12px 18px;
+        border-radius: 999px;
+        border: none;
+      }
+      .cta {
+        background: var(--accent);
+        color: white;
+      }
+      .ghost {
+        background: white;
+      }
+      .metrics {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px;
+      }
+      .overflow-case {
+        width: 180px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+    </style>
+  </head>
+  <body>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Launch Week</p>
+        <h1>Build an intentional project homepage with browser-first agent skills.</h1>
+        <p>
+          This fixture intentionally includes a truncation edge case so visual layout verification has something meaningful to inspect.
+        </p>
+        <div class="actions">
+          <button class="cta">Publish</button>
+          <button class="ghost">Preview</button>
+        </div>
+      </div>
+      <aside class="card">
+        <h2>Signals</h2>
+        <div class="metrics">
+          <div class="card"><strong>12</strong><br />Tasks</div>
+          <div class="card"><strong>4</strong><br />Agents</div>
+          <div class="card"><strong>98%</strong><br />Pass</div>
+        </div>
+        <p class="overflow-case">This string is intentionally too long for its container and should visually truncate.</p>
+      </aside>
+    </section>
+  </body>
+  </html>

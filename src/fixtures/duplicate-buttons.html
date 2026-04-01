@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Duplicate Buttons</title>
+    <style>
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+        margin: 48px;
+      }
+      .card {
+        border: 1px solid #ddd;
+        border-radius: 18px;
+        padding: 24px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Choose the left export button</h1>
+    <div class="grid">
+      <section class="card">
+        <h2>Analytics</h2>
+        <button>Export</button>
+      </section>
+      <section class="card">
+        <h2>Financials</h2>
+        <button>Export</button>
+      </section>
+    </div>
+  </body>
+  </html>
